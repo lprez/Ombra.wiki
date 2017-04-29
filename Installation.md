@@ -1,10 +1,10 @@
-###Desktop
+### Desktop
 
 Simply install Ombra from Hackage with no options:
 
     cabal install ombra
 
-###Browser
+### Browser
 
 `hashtables` needs to be installed using the `-fportable` option:
 
